@@ -102,9 +102,9 @@ Only slots where `i < LinkCount` are active. Unused `NeighborIndex` and `EdgeFla
 | `0x00` | `Normal` | Standard link. |
 | `0x01` | `SpecialTraversal` | Marks a link requiring special traversal behavior. |
 | `0x08` | `NoShortcut` | Prevents shortcutting across the edge and marks special movement behavior. |
-| `0x10` | `Unknown10` | Unknown |
-| `0x20` | `Unknown20` | Unknown |
-| `0x30` | `Unknown10_20` | Combined `Unknown10` / `Unknown20` flags. |
+| `0x10` | `BreachZoneManual` | Breach zone, manual trigger |
+| `0x20` | `BreachZoneAuto` | Breach zone, auto trigger |
+| `0x30` | `BreachZoneBoth` | Breach zone, auto and manual |
 
 ## Area State Table
 
