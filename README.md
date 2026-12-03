@@ -31,6 +31,7 @@ If you have any information to contribute, please reach out, open an issue or su
 - [TRN](DF2/TRN%20File%20Format.md)
 - [BMS](DF2/BMS%20File%20Format.md)
 - [3DI v8 Measured Corrections](DF2/3DI%20v8%20Measured%20Corrections.md)
+- [Executable Offsets](DF2/Executable%20Offsets.md)
 
 ### NovaWorld
 - [GLB (NovaWorld Global Lobby Browser/Bin)](Shared/GLB%20File%20Format.md)

@@ -14,6 +14,7 @@ where retail DF2 v8 files disagree with that page.
 | [TRN File Format](TRN%20File%20Format.md) | The plaintext `.trn` terrain manifest and the image formats it names |
 | [BMS File Format](BMS%20File%20Format.md) | The binary `.bms` mission layout: header, items, waypoint lists, areas and events |
 | [3DI v8 Measured Corrections](3DI%20v8%20Measured%20Corrections.md) | DF2 v8 model fields that differ from the shared 3DI page |
+| [Executable Offsets](Executable%20Offsets.md) | Build-specific `Df2.exe` function, table and data offsets |
 
 ## Method
 
