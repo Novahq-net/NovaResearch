@@ -14,6 +14,10 @@ The `.3DI` format is NovaLogic's binary 3D model container used in the early `De
 
 ***Note:*** BHD/C4/JOP/DFX/DFX2 use a different format even though they share the same (`.3DI`) extension. They are covered separately as they are unique formats.
 
+> **DF2 v8 correction set:** measured differences in the DF2 v8 material and collision
+> records are recorded in [DF2/3DI v8 Measured Corrections](../DF2/3DI%20v8%20Measured%20Corrections.md).
+> Read that page alongside the v8 tables below.
+
 ## 3DI Format
 
 ```
